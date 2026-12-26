@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10251d"><meta name="description" content="زاد المسلم - مواقيت الصلاة والقرآن والأذكار والقبلة والسبحة">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<title>زاد المسلم</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">☪ زاد المسلم</div><div id="today" class="muted"></div></header>
+<main>
+<section class="hero"><h1>زاد المسلم</h1><p>رفيقك اليومي للعبادة والذكر</p></section>
+<nav class="tabs">
+<button data-tab="prayer" class="active">الصلاة</button><button data-tab="quran">القرآن</button><button data-tab="adhkar">الأذكار</button><button data-tab="tasbeeh">السبحة</button><button data-tab="qibla">القبلة</button>
+</nav>
+<section id="prayer" class="panel active">
+<h2>مواقيت الصلاة</h2><div class="row"><input id="city" placeholder="المدينة مثل: بني سويف" value="Beni Suef"><button id="getPrayer">عرض المواقيت</button></div>
+<p id="prayerStatus" class="muted">يمكنك إدخال مدينتك لعرض المواقيت.</p><div id="prayerTimes" class="times"></div>
+</section>
+<section id="quran" class="panel">
+<h2>القرآن الكريم</h2><p class="muted">تصفح واقرأ القرآن الكريم نصيًا. لا يحتوي التطبيق على تشغيل صوتي.</p>
+<select id="surahSelect"><option>جارٍ تحميل قائمة السور...</option></select><article id="quranText" class="quranText">اختر سورة لبدء القراءة. يلزم الاتصال بالإنترنت عند فتح السورة أول مرة.</article>
+</section>
+<section id="adhkar" class="panel"><h2>أذكار مختارة</h2><div id="adhkarList"></div></section>
+<section id="tasbeeh" class="panel"><h2>السبحة الإلكترونية</h2><div class="counter" id="count">0</div><button id="increment" class="big">سبّح</button><button id="reset">تصفير</button></section>
+<section id="qibla" class="panel"><h2>اتجاه القبلة</h2><p>احسب اتجاه القبلة من موقعك. اسمح بالوصول إلى الموقع عند الطلب.</p><button id="getQibla">تحديد اتجاه القبلة</button><div id="qiblaResult" class="result"></div></section>
+</main><footer>زاد المسلم · اللهم اجعله علمًا نافعًا</footer>
+<script src="app.js"></script>
+</body></html>

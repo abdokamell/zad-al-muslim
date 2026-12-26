@@ -1,0 +1,1 @@
+{"name":"zad-al-muslim","version":"1.0.0","private":true,"description":"تطبيق زاد المسلم","scripts":{"start":"npx serve ."},"dependencies":{} }
